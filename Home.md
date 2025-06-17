@@ -1,10 +1,10 @@
-# 🔶 PwC Diversity & Inclusion Dashboard
+## 🔶 PwC Diversity & Inclusion Dashboard
 
-Objective:
+### Objective:
 Analyzed workforce diversity metrics to provide insights into hiring trends, promotions, turnover, and employee demographics.
 
 
-Tools & Skills Used:
+### Tools & Skills Used:
 Power BI (DAX, Data Modeling, Slicers, Filters, Drilldowns)
 Excel (Data Preparation)
 Data Cleaning & Transformation
