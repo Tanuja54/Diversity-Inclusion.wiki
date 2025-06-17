@@ -1,4 +1,4 @@
-🔶 PwC Diversity & Inclusion Dashboard
+# 🔶 PwC Diversity & Inclusion Dashboard
 
 Objective:
 Analyzed workforce diversity metrics to provide insights into hiring trends, promotions, turnover, and employee demographics.
